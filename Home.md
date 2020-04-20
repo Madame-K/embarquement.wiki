@@ -1,3 +1,13 @@
-Welcome to the embarquement wiki!
+# Embarquement
+Liste des élements indispensables pour une inclusion de nouveaux membres
 
-[test](https://github.com/Madame-K/embarquement/issues/2#issuecomment-615529696)
+*Attention : Différencier embarquement et accueil*
+
+- Totem ou gare centrale du projet: Explicitation des outils et de leurs différents usages
+- Les différents rôles et droits des contributeurs
+- Les règles de contributions & les règles d'exclusion
+
+- Tuto de l'outil utilisé pour gérer le projet (ici github) + cadre et structuration : peut êrte différent selon les groupes de travail
+- Tuto (graphique) pour explicitation de la license utilisée
+- Lien vers le code social ("code source" du projet)
+- Annuaire des membres, et référents des différents groupes de travail 
